@@ -1,0 +1,35 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Logs & temp
+*.log
+*.tmp
+*.swp
+
+# Builds / caches (add if you ever use these)
+dist/
+build/
+.cache/
+.parcel-cache/
+.next/
+out/
+.vercel/
+
+# Env / secrets (for future backends)
+.env
+.env.*
+
+# Large media (keep these out of Git unless using LFS)
+*.mp4
+*.mp3
+*.wav
+*.mov
+*.avi
+*.mkv
+*.webm
+*.zip
